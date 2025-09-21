@@ -1,5 +1,3 @@
-# Welcome to the online-movie-website wiki!
-
 ## Update Log:
 
 ### 25.09.21.
