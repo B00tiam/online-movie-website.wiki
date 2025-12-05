@@ -7,5 +7,9 @@ Therefore, a YouTube iframe was substituted instead, and it directly supports al
 
 ### 25.09.23.
 
+Implemented movie review function, achieved all of the contents in YouTube web course.
 
+### 25.12.05.
+
+Achieved login/register functions: 
 
