@@ -13,3 +13,9 @@ Implemented movie review function, achieved all of the contents in YouTube web c
 
 Achieved login/register functions: 
 
+### 26.03.07.
+
+Achieved the 1st function of new AI assistant: it allows users to search movies by the assist of AI agent, using prompts to get the title of movie.
+
+
+
