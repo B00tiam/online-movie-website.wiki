@@ -11,7 +11,7 @@ Implemented movie review function, achieved all of the contents in YouTube web c
 
 ### 25.12.05.
 
-Achieved login/register functions: 
+Achieved login/register functions: users can register new accounts for website, then only logged users can write reviews for movies.
 
 ### 26.03.18.
 
